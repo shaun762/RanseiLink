@@ -9,6 +9,7 @@
   </Folder>
   <Folder Name="/1 - Plugins/">
     <Project Path="Plugins/ChangelistPlugin/ChangelistPlugin.csproj" />
+    <Project Path="Plugins/CsvPlugin/CsvPlugin.csproj" />
     <Project Path="Plugins/DisableEventsPlugin/DisableEventsPlugin.csproj" />
     <Project Path="Plugins/MassActionPlugin/MassActionPlugin.csproj" />
     <Project Path="Plugins/PartialTransferPlugin/PartialTransferPlugin.csproj" />
@@ -30,6 +31,7 @@
   <Folder Name="/3 - Tests/">
     <Project Path="RanseiLink.ConsoleTests/RanseiLink.ConsoleTests.csproj" />
     <Project Path="RanseiLink.CoreTests/RanseiLink.CoreTests.csproj" />
+    <Project Path="RanseiLink.CsvPluginTests/RanseiLink.CsvPluginTests.csproj" />
     <Project Path="RanseiLink.WindowsTests/RanseiLink.WindowsTests.csproj" />
   </Folder>
 </Solution>
